@@ -1,0 +1,2 @@
+# Design-and-Implementation-of-AES-128-Encryption-and-Decryption-on-FPGA-Using-Verilog-HDL-
+With the increasing demand for secure digital systems, cryptographic algorithms play a vital role in protecting sensitive data. Among various encryption standards, the Advanced Encryption Standard (AES) is widely adopted due to its high security, efficiency, and suitability for both software and hardware implementations.
